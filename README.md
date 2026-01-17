@@ -81,5 +81,4 @@ transitions are enforced through a finite-state validation map. Concurrency duri
 and courier assignment is handled using an application-level mutex (lock) to ensure atomic operations
 and prevent double assignment. Courier movement and order progression are managed by a background scheduler
 running at fixed intervals. In production, I would replace the in-memory store with a transactional database 
-and use database-level locking or distributed locks. Another key scalability improvement would be moving 
-assignment and movement logic to message queues and worker services to handle high traffic reliably
+and use database-level locking or distributed locks. 
