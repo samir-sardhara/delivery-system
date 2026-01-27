@@ -1,7 +1,7 @@
 API Documentation  
 
 ** Create couries
-Method : POST
+Method: POST
 URL : localhost:3000/couries
 
 BODY: 
@@ -26,7 +26,7 @@ RESOPNSE:
 
 ** Create Order
 Method : POST
-URE : http://localhost:3000/orders
+URL : http://localhost:3000/orders
 
 BODY :
 {
